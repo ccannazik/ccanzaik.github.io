@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turkish Islamic Scientists | Knowledge Atlas</title>
+    <meta
+      name="description"
+      content="Teacher-ready atlas to help students discover Turkish and Turkic Islamic scientists, investigate milestones, and launch their own STEM projects."
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="branding">
+          <span class="site-logo" aria-hidden="true">☾</span>
+          <div>
+            <h1>Turkish Islamic Scientists</h1>
+            <p class="tagline">Discovery atlas for classrooms</p>
+          </div>
+        </div>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="#overview">Origins</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#missions">Discovery Missions</a></li>
+            <li><a href="#project-lab">Project Lab</a></li>
+            <li><a href="#scientists">Scientists</a></li>
+            <li><a href="#teacher-toolkit">Teacher Toolkit</a></li>
+            <li><a href="#resources">Resources</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h2>Bring centuries of Anatolian science into your classroom</h2>
+            <p>
+              This teacher-ready atlas equips students to investigate Turkish and
+              Turkic innovators across eras, trace discoveries, and prototype their
+              own STEM projects. Use the discovery missions, project blueprints, and
+              classroom toolkit to run inquiry-based lessons.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#missions">Launch a discovery mission</a>
+              <a class="btn secondary" href="#project-lab">Plan a student project</a>
+              <button class="btn tertiary" id="open-chatbot" type="button">
+                Ask the Atlas Guide
+              </button>
+            </div>
+          </div>
+          <div class="hero-card" role="note" aria-label="Contextual note">
+            <h3>Why start in the BCE era?</h3>
+            <p>
+              The scientific achievements of Turkish Islamic scholars were built
+              upon earlier knowledge cultivated in Anatolia. The timeline begins
+              with pre-Islamic thinkers to show how regional ideas fed into the
+              flourishing of Islamic science after the 8th century.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="overview" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Intellectual Horizons</h2>
+            <p>
+              Anatolia and the Turkic world formed a crossroads of civilizations.
+              From Hellenistic astronomy to Seljuk observatories and Ottoman
+              engineering, scholars synthesized ideas across cultures.
+            </p>
+          </header>
+          <div class="grid overview-grid">
+            <article class="card">
+              <h3>Antique Foundations (pre-7th century)</h3>
+              <p>
+                Classical thinkers such as <strong>Thales of Miletus</strong> and
+                <strong>Hipparchus of Nicaea</strong> worked in Anatolia,
+                establishing observational astronomy and mathematical reasoning
+                that later Islamic scholars translated and expanded.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Seljuk &amp; Early Ottoman Flourishing</h3>
+              <p>
+                Turkic scholars like <strong>Nizam al-Mulk</strong>,
+                <strong>Qadi Zada al-Rumi</strong>, and <strong>Ali Qushji</strong>
+                led observatories, madrasas, and translation projects that tied
+                Central Asian, Persian, and Arabic scientific traditions together.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Modern Republic &amp; Global Impact</h3>
+              <p>
+                Contemporary scientists including <strong>Cahit Arf</strong>,
+                <strong>Gazi Yaşargil</strong>, and Nobel laureate
+                <strong>Aziz Sancar</strong> advanced mathematics, neurosurgery,
+                and molecular biology while building research institutions in
+                Türkiye and abroad.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="missions" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Discovery Missions</h2>
+            <p>
+              Ready-to-run investigations that connect students with primary sources,
+              real-world challenges, and Turkish Islamic scientists. Each mission
+              includes inquiry prompts, maker tasks, and celebration ideas.
+            </p>
+          </header>
+          <div class="mission-controls">
+            <div class="filter-group">
+              <label for="mission-era">Focus era</label>
+              <select id="mission-era">
+                <option value="all">All eras</option>
+              </select>
+            </div>
+            <p class="mission-runtime">
+              <strong>Tip:</strong> Pair missions with the timeline to build historical
+              context before prototyping.
+            </p>
+          </div>
+          <div id="mission-grid" class="grid mission-grid" aria-live="polite"></div>
+          <aside class="mission-coach card">
+            <h3>Facilitation Moves</h3>
+            <ul>
+              <li>Start with a wonder wall: capture questions students surface while scanning the timeline.</li>
+              <li>Offer roles (historian, designer, storyteller) so every student contributes to the mission briefing.</li>
+              <li>Use the project lab section to extend inquiry into multi-week design sprints.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="timeline" class="section alt">
+        <div class="container">
+          <header class="section-header">
+            <h2>Chronological Timeline</h2>
+            <p>
+              Discover key milestones. Select an era to focus on, or scroll to
+              follow the continuity of ideas from antiquity to today.
+            </p>
+          </header>
+          <div class="timeline-controls">
+            <label for="timeline-era">Filter by era</label>
+            <select id="timeline-era" aria-controls="timeline-events">
+              <option value="all">All eras</option>
+            </select>
+          </div>
+          <ol id="timeline-events" class="timeline" aria-live="polite"></ol>
+        </div>
+      </section>
+
+      <section id="project-lab" class="section alt">
+        <div class="container">
+          <header class="section-header">
+            <h2>Student Project Lab</h2>
+            <p>
+              Translate inspiration into action. These project blueprints align with
+              mission themes and guide students through planning, prototyping, and
+              showcasing their work.
+            </p>
+          </header>
+          <div id="project-gallery" class="grid project-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="scientists" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Scholar Profiles</h2>
+            <p>
+              Filter by discipline or era to explore condensed biographies and
+              signature works. Each card links to reference material for deeper
+              study.
+            </p>
+          </header>
+
+          <div class="filters" role="region" aria-label="Scientist filters">
+            <div class="filter-group">
+              <label for="filter-era">Era</label>
+              <select id="filter-era">
+                <option value="all">All eras</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="filter-discipline">Discipline</label>
+              <select id="filter-discipline">
+                <option value="all">All disciplines</option>
+              </select>
+            </div>
+            <div class="filter-group search-group">
+              <label for="filter-search">Search</label>
+              <input
+                type="search"
+                id="filter-search"
+                placeholder="Search by name or keywords"
+              />
+            </div>
+          </div>
+
+          <div id="scientist-grid" class="grid cards-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="atlas-notes" class="section alt">
+        <div class="container">
+          <header class="section-header">
+            <h2>How to Navigate This Atlas</h2>
+          </header>
+          <div class="grid overview-grid">
+            <article class="card">
+              <h3>Interactive Filters</h3>
+              <p>
+                Combine the era, discipline, and keyword filters to surface
+                connections—for example, Ottoman-era astronomers or mathematicians
+                working on algebraic analysis.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Timeline Storytelling</h3>
+              <p>
+                Events include research breakthroughs, institutional milestones,
+                and translations that carried ideas across cultures. Click an
+                entry to highlight the associated scholar.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Expanding the Collection</h3>
+              <p>
+                Use the contribution guide in the resources section to suggest new
+                scientists or sources. The atlas is designed for classrooms,
+                museums, and independent researchers.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="teacher-toolkit" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Teacher Toolkit</h2>
+            <p>
+              Slide into facilitation mode with rubrics, discussion protocols, and
+              cross-curricular connections tailored for grades 8–12.
+            </p>
+          </header>
+          <div class="grid toolkit-grid">
+            <article class="card">
+              <h3>Lesson Launchers</h3>
+              <ul>
+                <li>5-minute hook questions aligned to each era.</li>
+                <li>Primary source warm-ups using manuscript excerpts.</li>
+                <li>Protocol cards for Socratic seminars and gallery walks.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Assessment Toolkit</h3>
+              <ul>
+                <li>Design rubric for evaluating prototypes and research depth.</li>
+                <li>Scientist profile one-pager template (editable).</li>
+                <li>Reflection journal prompts for self and peer assessment.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Career &amp; STEAM Connections</h3>
+              <ul>
+                <li>Modern STEM pathways linked to each historical discipline.</li>
+                <li>Guest speaker outreach script and email template.</li>
+                <li>Extension ideas for robotics, media arts, and biomedical tracks.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="resources" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Further Reading &amp; Digital Resources</h2>
+            <p>
+              Dive deeper with curated books, academic articles, and digital
+              archives focused on Islamic science in Anatolia and the wider Turkic
+              world.
+            </p>
+          </header>
+          <div class="grid resources-grid">
+            <article class="card">
+              <h3>Books &amp; Articles</h3>
+              <ul>
+                <li>
+                  Ihsan Fazlioglu, <em>Science among the Ottomans: The Cultural
+                  Creation and Exchange of Knowledge</em>
+                </li>
+                <li>
+                  Ekmeleddin Ihsanoglu (ed.), <em>History of the Ottoman
+                  Scientific Institutions</em>
+                </li>
+                <li>
+                  Aydin Sayili, <em>The Observatory in Islam</em>
+                </li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Digital Collections</h3>
+              <ul>
+                <li>
+                  <a href="https://islamicheritage.bodleian.ox.ac.uk/" target="_blank" rel="noreferrer"
+                    >Bodleian Libraries: Islamic Manuscripts</a
+                  >
+                </li>
+                <li>
+                  <a href="https://muslimheritage.com/" target="_blank" rel="noreferrer"
+                    >Muslim Heritage</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.tubitak.gov.tr/en" target="_blank" rel="noreferrer"
+                    >TÜBİTAK Research Portal</a
+                  >
+                </li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Contribute</h3>
+              
+              <p>
+                Coming soon: a GitHub repository for collaborative annotations and
+                translations.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="chatbot-widget">
+      <button
+        id="chatbot-toggle"
+        class="chatbot-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="chatbot-panel"
+      >
+        <span aria-hidden="true">🤖</span>
+        <span>Atlas Guide</span>
+      </button>
+      <section
+        id="chatbot-panel"
+        class="chatbot-panel"
+        role="dialog"
+        aria-label="Atlas Guide Chatbot"
+        hidden
+      >
+        <header class="chatbot-header">
+          <div>
+            <h2>Atlas Guide</h2>
+            <p>Chat support for missions, projects, and scientist spotlights.</p>
+          </div>
+          <button id="chatbot-close" class="chatbot-close" type="button" aria-label="Close chat">
+            ×
+          </button>
+        </header>
+        <div id="chatbot-messages" class="chatbot-messages" aria-live="polite"></div>
+        <div id="chatbot-quick-replies" class="chatbot-quick-replies"></div>
+        <form id="chatbot-form" class="chatbot-form">
+          <label class="visually-hidden" for="chatbot-input">Ask a question</label>
+          <input
+            id="chatbot-input"
+            name="message"
+            type="text"
+            placeholder="Ask about a scientist, mission, or project idea…"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>
+          &copy; <span id="current-year"></span> Knowledge Atlas. Licensed under
+          CC BY-SA 4.0 unless otherwise noted.
+        </p>
+        <p>
+          Built to celebrate the continuum of scientific inquiry across Anatolia,
+          Central Asia, and the global Turkish diaspora.
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+  </body>
+</html>
+
